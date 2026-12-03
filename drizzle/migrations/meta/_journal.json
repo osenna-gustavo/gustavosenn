@@ -29,6 +29,13 @@
       "when": 1793445653876,
       "tag": "0003_rental_visit_status_and_datetime",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1796314934375,
+      "tag": "0004_hub_alimentacao",
+      "breakpoints": true
     }
   ]
 }
